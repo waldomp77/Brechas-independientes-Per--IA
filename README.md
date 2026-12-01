@@ -5,7 +5,6 @@
 
 ### 👥 Integrantes del Equipo
 * **Miguel Andre Chata Vilca** (`mchata@pucp.edu.pe`) — Sociología
-* **Kathia Mercedes Ordoñez Porras** (`kathia.ordonez.porras@gmail.com`) — Economía
 * **Waldo Morales Paredes** (`waldomp77@gmail.com`) — Economía
 
 ---
