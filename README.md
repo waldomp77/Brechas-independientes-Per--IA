@@ -4,11 +4,6 @@
 ### *Arquitectura Híbrida: Econometría Aplicada, Ingeniería de Datos e IA Generativa (NLP + RAG)*
 
 `🏛️ PUCP · Especialización en IA Generativa` &nbsp;·&nbsp; `🐍 Python 3.13` &nbsp;·&nbsp; `📓 Google Colab` &nbsp;·&nbsp; `📊 INEI EPEN · BCRPData · OIT · El Peruano`
-<kbd>&nbsp;:classical_building: PUCP · Especialización en IA Generativa&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;:snake: Python 3.13&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;:notebook: Google Colab&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;:chart_with_upwards_trend: OLS Robusto (HC1)&nbsp;</kbd> &nbsp;
-<kbd>&nbsp;:spider: Selenium + APIs REST&nbsp;</kbd>
 
 **Programa de Especialización en IA Generativa — Pontificia Universidad Católica del Perú (PUCP)**  
 **Curso:** Fundamentos de Programación para IA Generativa  
