@@ -1,15 +1,13 @@
 <div align="center">
 
-<img src="https://demolab.com" alt="Typing SVG" />
-
 # :bar_chart: Brechas de Género e Informalidad en Trabajadores Independientes del Perú (2022–2025)
 ### *Arquitectura Híbrida: Econometría Aplicada, Ingeniería de Datos e IA Generativa (NLP + RAG)*
 
-[![PUCP](https://shields.io)](https://pucp.edu.pe)
-[![Python](https://shields.io)](https://python.org)
-[![Google Colab](https://shields.io)](https://google.com)
-[![Econometria](https://shields.io)](https://statsmodels.org)
-[![Scraping](https://shields.io)](https://selenium.dev)
+<kbd>&nbsp;:classical_building: PUCP · Especialización en IA Generativa&nbsp;</kbd> &nbsp;
+<kbd>&nbsp;:snake: Python 3.13&nbsp;</kbd> &nbsp;
+<kbd>&nbsp;:notebook: Google Colab&nbsp;</kbd> &nbsp;
+<kbd>&nbsp;:chart_with_upwards_trend: OLS Robusto (HC1)&nbsp;</kbd> &nbsp;
+<kbd>&nbsp;:spider: Selenium + APIs REST&nbsp;</kbd>
 
 **Programa de Especialización en IA Generativa — Pontificia Universidad Católica del Perú (PUCP)**  
 **Curso:** Fundamentos de Programación para IA Generativa  
@@ -22,8 +20,8 @@
 
 | Integrante | Correo Electrónico | Especialidad | Rol en el Proyecto |
 | :--- | :--- | :---: | :--- |
-| **Miguel Andre Chata Vilca** | `mchata@pucp.edu.pe` | ![Sociologia](https://shields.io) | Análisis sociolaboral, modelado econométrico y diseño de prompts |
-| **Waldo Morales Paredes** | `waldomp77@gmail.com` | ![Economia](https://shields.io) | Web Scraping, integración de APIs, arquitectura NLP/RAG y GitHub |
+| **Miguel Andre Chata Vilca** | `mchata@pucp.edu.pe` | <kbd>Sociología</kbd> | Análisis sociolaboral, modelado econométrico y diseño de prompts |
+| **Waldo Morales Paredes** | `waldomp77@gmail.com` | <kbd>Economía</kbd> | Web Scraping, integración de APIs, arquitectura NLP/RAG y GitHub |
 
 ---
 
@@ -34,11 +32,11 @@
 
 | Dimensión Analizada | Indicador Clave | Evidencia Cuantitativa | Fuente Oficial |
 | :--- | :---: | :--- | :--- |
-| **Brecha Salarial Ajustada** | ![Brecha](https://shields.io) | Penalización condicional ($\beta = -0.4762, p < 0.001$) a igualdad de capital humano y sector | INEI — EPEN (2022–2025) |
-| **Techo de Cristal Educativo** | ![Posgrado](https://shields.io) | La brecha escala de **$1.87\%$** (sin nivel) a **$34.18\%$** (universitaria) y **$34.38\%$** (posgrado) | INEI — EPEN (2022–2025) |
-| **Informalidad Tributaria** | ![Sin RUC](https://shields.io) | Formalizarse como Persona Jurídica eleva el log-ingreso en **$+0.9822$** | INEI — EPEN (2022–2025) |
-| **Deflactor Macroeconómico** | ![IPC](https://shields.io) | Extracción mensual (`Ene.2022–Dic.2025`, base 2025) para expresar `INGTOT` en soles reales | BCRPData (`PN01270PM`) |
-| **Vulnerabilidad y Marco Legal** | ![OIT](https://shields.io) | **$52.51\%$** empleo vulnerable femenino vs. **$43.44\%$** masculino + **19 normas legales** | OIT + *El Peruano* (`data/`) |
+| **Brecha Salarial Ajustada** | :red_circle: **`-37.89%`** | Penalización condicional ($\beta = -0.4762, p < 0.001$) a igualdad de capital humano y sector | INEI — EPEN (2022–2025) |
+| **Techo de Cristal Educativo** | :orange_circle: **`34.38%`** | La brecha escala de **$1.87\%$** (sin nivel) a **$34.18\%$** (universitaria) y **$34.38\%$** (posgrado) | INEI — EPEN (2022–2025) |
+| **Informalidad Tributaria** | :yellow_circle: **`86.3%`** | Autoempleo sin RUC; formalizarse como Persona Jurídica eleva el log-ingreso en **$+0.9822$** | INEI — EPEN (2022–2025) |
+| **Deflactor Macroeconómico** | :blue_circle: **`48 Meses`** | Serie mensual IPC (`Ene.2022–Dic.2025`, base 2025) para expresar `INGTOT` en soles reales | BCRPData (`PN01270PM`) |
+| **Vulnerabilidad y Marco Legal** | :purple_circle: **`52.51%`** | **$52.51\%$** empleo vulnerable femenino vs. **$43.44\%$** masculino + **19 normas legales** | OIT + *El Peruano* (`data/`) |
 
 ---
 
@@ -60,12 +58,12 @@ $$\widehat{\ln(\text{Ingreso})} = 5.0790 - \mathbf{0.4762}\,(\text{Mujer}) + 0.0
 
 | Especificación del Modelo | Variables Incorporadas | Coef. Mujer ($\beta_1$) | Brecha Exacta | Ajuste ($R^2$) | Criterio AIC |
 | :--- | :--- | :---: | :---: | :---: | :---: |
-| :blue_square: **M1 · Línea Base** | `mujer` (brecha bruta sin controles) | $-0.4510^{***}$ | ![M1](https://shields.io) | `0.0436` | `871,822` |
-| :yellow_square: **M2 · Capital Humano** | `+ edad + edad² + nivel_educativo` | $-0.4066^{***}$ | ![M2](https://shields.io) | `0.1606` | `833,261` |
-| :orange_square: **M3 · Estructura Productiva** | `+ sector_economico + registro_sunat` | $-0.4856^{***}$ | ![M3](https://shields.io) | `0.2865` | `785,204` |
-| :green_square: **M4 · Especificación Completa** | `+ area + departamento + anio` | $\mathbf{-0.4762^{***}}$ | ![M4](https://shields.io) | **`0.3158`** | **`772,863`** |
+| :blue_square: **M1 · Línea Base** | `mujer` (brecha bruta sin controles) | `-0.4510 ***` | <kbd>-36.30%</kbd> | `0.0436` | `871,822` |
+| :yellow_square: **M2 · Capital Humano** | `+ edad + edad² + nivel_educativo` | `-0.4066 ***` | <kbd>-33.41%</kbd> | `0.1606` | `833,261` |
+| :orange_square: **M3 · Estructura Productiva** | `+ sector_economico + registro_sunat` | `-0.4856 ***` | <kbd>-38.47%</kbd> | `0.2865` | `785,204` |
+| :green_square: **M4 · Especificación Completa** | `+ area + departamento + anio` | **`-0.4762 ***`** | <kbd><b>-37.89%</b></kbd> | **`0.3158`** | **`772,863`** |
 
-> *Nota: Errores estándar robustos HC1. $^{***}p < 0.001$. Categorías base: Hombre, Sin nivel educativo, Agropecuario/Pesca, Sin RUC, Rural, Amazonas, Año 2022.*
+> *Nota: Errores estándar robustos HC1 (`***` p < 0.001). Categorías base: Hombre, Sin nivel educativo, Agropecuario/Pesca, Sin RUC, Rural, Amazonas, Año 2022.*
 
 ---
 
@@ -101,10 +99,32 @@ flowchart LR
 
 ## 4. Organización del Repositorio y Acceso Directo
 
-| Ruta / Archivo | Módulo | Ejecución Rápida | Contenido Principal |
+| Ruta / Archivo | Módulo | Ejecución | Contenido Principal |
 | :--- | :---: | :---: | :--- |
 | :page_facing_up: [`README.md`](./README.md) | Docs | — | Propuesta metodológica, ecuación econométrica, hallazgos y arquitectura |
-| :notebook: `notebooks/Tarea_1_Brecha...ipynb` | Econometría | [![Open In Colab](https://google.comassets/colab-badge.svg)](https://google.comgithub/waldomp77/Brechas-independientes-Per--IA) | Limpieza de microdatos EPEN, análisis exploratorio, mapas y regresiones MCO (`HC1`) |
-| :notebook: [`notebooks/Tarea_02.ipynb`](./notebooks/Tarea_02.ipynb) | Scraping/APIs | [![Open In Colab](https://google.comassets/colab-badge.svg)](https://google.comgithub/waldomp77/Brechas-independientes-Per--IA/blob/main/notebooks/Tarea_02.ipynb) | Web scraping (`Selenium` + `BeautifulSoup`) y APIs REST (`BCRPData` / `OIT`) |
-| :notebook: `notebooks/03_NLP_RAG...ipynb` | IA Generativa | [![Open In Colab](https://google.comassets/colab-badge.svg)](https://google.comgithub/waldomp77/Brechas-independientes-Per--IA) | Pipeline de embeddings ocupacionales, chunking normativo y sistema RAG |
+| :notebook: `notebooks/Tarea_1_Brecha...ipynb` | Econometría | [:rocket: Abrir en Colab](https://google.com) | Limpieza de microdatos EPEN, análisis exploratorio, mapas y regresiones MCO (`HC1`) |
+| :notebook: [`notebooks/Tarea_02.ipynb`](./notebooks/Tarea_02.ipynb) | Scraping/APIs | [:rocket: Abrir en Colab](https://google.com/blob/main/notebooks/Tarea_02.ipynb) | Web scraping (`Selenium` + `BeautifulSoup`) y APIs REST (`BCRPData` / `OIT`) |
+| :notebook: `notebooks/03_NLP_RAG...ipynb` | IA Generativa | [:rocket: Abrir en Colab](https://google.com) | Pipeline de embeddings ocupacionales, chunking normativo y sistema RAG |
 | :bar_chart: [`data/`](./data) | Datasets | — | Catálogos EPEN (`104` enlaces), validaciones (`1,825,761` reg.), IPC BCRP (`48` meses), OIT y `12` normas |
+| :bookmark_tabs: [`docs/Tarea_02.pdf`](./docs/Tarea_02.pdf) | Presentación | — | Presentación ejecutiva en formato académico Beamer |
+
+---
+
+<details>
+<summary><b>:mag: Ver Detalles Técnicos del Corpus y Diccionario de Variables (Clic para desplegar)</b></summary>
+<br>
+
+* **Variable Dependiente (`log_ingreso`):** Logaritmo natural del ingreso laboral mensual total (`INGTOT > 0`) de trabajadores independientes (`C310` en categorías empleador/patrono y trabajador independiente).
+* **Deflactor Real (BCRP):** Serie mensual `PN01270PM` (Índice de Precios al Consumidor de Lima Metropolitana, `Ene.2022–Dic.2025`), permitiendo convertir ingresos nominales a soles constantes de 2025.
+* **Corpus Normativo (*El Peruano*):** 19 registros indexados y 12 textos completos descargados sobre regímenes tributarios (NRUS, RER, RMT), formalización de MYPES y brechas laborales.
+
+</details>
+
+---
+
+## 5. Hoja de Ruta del Proyecto
+
+- [x] **Fase 1 · Modelado Econométrico:** Diagnóstico y regresiones MCO con errores robustos HC1 sobre EPEN 2022–2025 ($n = 295,813$).
+- [x] **Fase 2 · Ingeniería de Datos:** Automatización mediante Web Scraping y APIs REST (EPEN, BCRPData, OIT y *El Peruano*).
+- [ ] **Fase 3 · Indexación Semántica:** Generación de embeddings sobre ocupaciones independientes y chunking de normas legales en `/data`.
+- [ ] **Fase 4 · Despliegue RAG:** Prototipo funcional de Copiloto de Políticas Públicas con evaluación de respuestas basadas en evidencia.
