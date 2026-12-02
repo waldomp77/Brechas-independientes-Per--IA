@@ -111,11 +111,12 @@ Mediante automatización con <b>Selenium</b> y <b>BeautifulSoup</b> sobre el por
 
 ## 4. Organización del Repositorio y Acceso Directo
 
-| Ruta / Archivo | Módulo | Ejecución Rápida | Contenido Principal |
-| :--- | :---: | :---: | :--- |
-| :page_facing_up: [`README.md`](./README.md) | Docs | — | Propuesta metodológica, ecuación econométrica, hallazgos y arquitectura |
-| :notebook: `notebooks/Tarea_1_Brecha...ipynb` | Econometría | [:rocket: Abrir en Colab](https://google.com) | Limpieza de microdatos EPEN, análisis exploratorio, mapas y regresiones MCO (`HC1`) |
-| :notebook: notebooks/Tarea_02.ipynb | Scraping/APIs | :rocket: Abrir en Colab | Web scraping (Selenium + BeautifulSoup) y APIs REST (BCRPData / OIT) |
-| :notebook: notebooks/03_NLP_RAG...ipynb | IA Generativa | :rocket: Abrir en Colab | Pipeline de embeddings ocupacionales, chunking normativo y sistema RAG |
-| :bar_chart: data/ | Datasets | — | Catálogos EPEN (104 enlaces), validaciones (1,825,761 reg.), IPC BCRP, 4 diccionarios PDF y 12 normas .txt |
-| :bookmark_tabs: docs/Tarea_02.pdf | Presentación | — | Presentación ejecutiva en formato académico Beamer |
+| Ruta / Archivo | Módulo | Contenido Principal |
+| :--- | :---: | :--- |
+| :page_facing_up: [`README.md`](./README.md) | Docs | Propuesta metodológica, ecuación econométrica, hallazgos y arquitectura |
+| :notebook: `notebooks/Tarea_1_Brecha...ipynb` | Econometría | Limpieza de microdatos EPEN, análisis exploratorio, mapas y regresiones MCO (`HC1`) |
+| :notebook: [`notebooks/Tarea_02.ipynb`](./notebooks/Tarea_02.ipynb) | Scraping/APIs | Web scraping (`Selenium` + `BeautifulSoup`) y APIs REST (`BCRPData` / `OIT`) |
+| :notebook: `notebooks/03_NLP_RAG...ipynb` | IA Generativa | Pipeline de embeddings ocupacionales, chunking normativo y sistema RAG |
+| :bar_chart: [`data/`](./data) | Datasets | Catálogos EPEN (`104` enlaces), validaciones (`1,825,761` reg.), IPC BCRP, `4` diccionarios PDF y `12` normas `.txt` |
+| :bookmark_tabs: [`docs/Tarea_02.pdf`](./docs/Tarea_02.pdf) | Presentación | Presentación ejecutiva en formato académico Beamer |
+
